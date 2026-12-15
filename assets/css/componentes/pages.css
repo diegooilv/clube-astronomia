@@ -195,13 +195,6 @@
     opacity: 0.75;
 }
 
-.pagina-aviso {
-    margin-bottom: 1.5rem;
-    color: var(--color-text-muted);
-    font-size: 0.9rem;
-    line-height: 1.5;
-}
-
 .pagina-grade {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
