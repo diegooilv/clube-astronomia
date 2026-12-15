@@ -1,0 +1,24 @@
+
+:root {
+    --color-background: #020e1e;
+    --color-surface: #030f20;
+    --color-surface-border: #14243c;
+
+    --color-primary: #7860ef;
+    --color-primary-light: #a99af5;
+
+    --color-text: #f5f5f7;
+    --color-text-secondary: #e0e4ec;
+    --color-text-muted: #a9c5e8;
+
+    --color-border: #172b49;
+    --color-border-hover: #7860ef;
+
+    --font-family: Arial, Helvetica, sans-serif;
+
+    --container-padding: 4.3%;
+    --content-width: 1200px;
+
+    --border-radius: 12px;
+    --transition: 0.3s ease;
+}

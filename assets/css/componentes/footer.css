@@ -1,0 +1,112 @@
+
+.rodape {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 25px var(--container-padding);
+    min-height: 110px;
+
+    background-color: var(--color-background);
+    border-top: 1px solid var(--color-border);
+}
+
+.rodape-ifrs img {
+    width: 195px;
+    max-width: 100%;
+    height: auto;
+}
+
+.rodape-frase {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+.rodape-frase span {
+    width: 58px;
+    height: 2px;
+    background-color: var(--color-primary);
+}
+
+.rodape-frase p {
+    color: var(--color-primary-light);
+    font-size: 0.95rem;
+    white-space: nowrap;
+}
+
+.rodape-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.rodape-links a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: color var(--transition);
+}
+
+.rodape-links a:hover {
+    color: var(--color-primary);
+}
+
+.rodape-links svg {
+    width: 26px;
+    height: 26px;
+    flex-shrink: 0;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+@media (max-width: 1000px) {
+    .rodape {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .rodape-frase {
+        order: 3;
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .rodape {
+        flex-direction: column;
+        gap: 25px;
+        padding: 30px 15px;
+    }
+
+    .rodape-ifrs img {
+        width: 180px;
+    }
+
+    .rodape-frase {
+        gap: 12px;
+        order: 0;
+    }
+
+    .rodape-frase span {
+        width: 25px;
+    }
+
+    .rodape-frase p {
+        font-size: 0.8rem;
+        white-space: normal;
+        text-align: center;
+    }
+
+    .rodape-links {
+        flex-direction: column;
+        gap: 18px;
+    }
+}

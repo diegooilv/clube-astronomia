@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Acesse os artigos científicos publicados pelo Clube de Astronomia em Rolante."
+    />
+    <title>Artigos | Clube de Astronomia em Rolante</title>
+    <link rel="stylesheet" href="assets/css/main.css" />
+  </head>
+  <body>
+    <header class="cabecalho">
+      <a href="index.html" class="identidade">
+        <img src="assets/img/logo.png" alt="Logo do Clube de Astronomia" />
+        <p>
+          <strong>Clube de Astronomia</strong>
+          <span>em Rolante</span>
+        </p>
+      </a>
+      <button
+        class="menu-toggle"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="menu-principal"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav id="menu-principal">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="encontros.html">Encontros</a></li>
+          <li><a href="eventos.html">Eventos Científicos</a></li>
+          <li><a href="artigos.html">Artigos Publicados</a></li>
+          <li><a href="equipe.html">Equipe</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section id="artigos" class="pagina-conteudo">
+        <div class="pagina-intro-layout">
+          <div class="pagina-intro-texto">
+            <h1>Artigos Científicos Publicados</h1>
+            <p class="pagina-resumo">
+              Confira exemplos de como os artigos e trabalhos do projeto podem
+              ser apresentados nesta página.
+            </p>
+          </div>
+          <img
+            class="pagina-decoracao"
+            src="assets/img/orbit-decoration.svg"
+            alt=""
+            aria-hidden="true"
+          />
+        </div>
+        <p class="pagina-aviso">
+          As publicações são carregadas de assets/data/publications.json. Para
+          adicionar um endereço a um card, preencha o campo link nesse arquivo.
+        </p>
+        <div
+          class="pagina-grade"
+          data-conteudo="publicacoes"
+          data-arquivo="assets/data/publications.json"
+        ></div>
+      </section>
+    </main>
+    <footer class="rodape">
+      <div class="rodape-ifrs">
+        <img
+          src="assets/img/banner ifrs.png"
+          alt="Instituto Federal do Rio Grande do Sul - Campus Rolante"
+        />
+      </div>
+      <div class="rodape-frase">
+        <span></span>
+        <p>Ciência, conhecimento e novas descobertas!</p>
+        <span></span>
+      </div>
+      <div class="rodape-links">
+        <a
+          href="https://clubeastronomiarolante.blogspot.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.72"
+            />
+            <path
+              d="M14 11a5 5 0 0 0-7.07 0l-3 3A5 5 0 0 0 11 21.07l1.72-1.72"
+            />
+          </svg>
+          <span>Blog do Clube de Astronomia</span>
+        </a>
+        <a
+          href="https://www.instagram.com/clube_astronomia_rolante/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" />
+          </svg>
+          <span>Instagram</span>
+        </a>
+      </div>
+    </footer>
+    <script src="assets/js/menu.js"></script>
+    <script src="assets/js/content-loader.js"></script>
+  </body>
+</html>

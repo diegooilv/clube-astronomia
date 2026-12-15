@@ -1,0 +1,28 @@
+{
+  "eventos": [
+    {
+      "titulo": "⭐ Apresentação da mostra técnica do Campus Feliz - 2026",
+      "ano": "2026",
+      "descricao": "Em 15 de outubro, na Mostra Técnica 2026, foram apresentados os projetos Clube de Astronomia em Rolante e Ciência é Trilegal, compartilhando atividades, objetivos e resultados.",
+      "local": "IFRS Campus Feliz",
+      "link": "https://clubeastronomiarolante.blogspot.com/2026/10/apresentacao-da-mostra-tecnica-do.html",
+      "texto_link": "Ver detalhes do evento"
+    },
+    {
+      "titulo": "Apresentação MoEPEx - 2026",
+      "ano": "2026",
+      "descricao": "Os projetos Ciência é Trilegal e Clube de Astronomia apresentaram suas atividades e resultados na MoEPEx, trocando conhecimentos com outros participantes.",
+      "local": "MoEPEx – Mostra de Ensino, Pesquisa e Extensão",
+      "link": "https://clubeastronomiarolante.blogspot.com/2026/09/apresentacao-moepex-2026.html",
+      "texto_link": "Ver detalhes do evento"
+    },
+    {
+      "titulo": "Pelo segundo ano consecutivo, o Projeto de Extensão “Ciência é Trilegal” é Destaque de Sessão no Salão do IFRS.",
+      "ano": "2025",
+      "descricao": "O trabalho “Ciência é Trilegal: ensino lúdico e investigativo nos anos iniciais”, apresentado pela bolsista Francieli das Neves Wanner, foi destaque de sessão.",
+      "local": "Salão do IFRS",
+      "link": "https://clubeastronomiarolante.blogspot.com/2025/12/pelo-segundo-ano-consecutivo-o-projeto.html",
+      "texto_link": "Ver detalhes do evento"
+    }
+  ]
+}

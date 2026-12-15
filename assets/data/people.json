@@ -1,0 +1,28 @@
+{
+  "pessoas": [
+    {
+      "nome": "Gabriel Marchesan",
+      "cargo": "Professor",
+      "contato": "https://busca-cv-lattes.cnpq.br/curriculo/4713518772675005",
+      "foto": "./../assets/img/peoples/marchesan.png"
+    },
+    {
+      "nome": "Gabriel Marchesan",
+      "cargo": "Professor",
+      "contato": "https://busca-cv-lattes.cnpq.br/curriculo/4713518772675005",
+      "foto": "./../assets/img/peoples/marchesan.png"
+    },
+    {
+      "nome": "Gabriel Marchesan",
+      "cargo": "Professor",
+      "contato": "https://busca-cv-lattes.cnpq.br/curriculo/4713518772675005",
+      "foto": "./../assets/img/peoples/marchesan.png"
+    },
+    {
+      "nome": "Gabriel Marchesan",
+      "cargo": "Professor",
+      "contato": "https://busca-cv-lattes.cnpq.br/curriculo/4713518772675005",
+      "foto": "./../assets/img/peoples/marchesan.png"
+    }
+  ]
+}

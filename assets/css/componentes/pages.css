@@ -1,0 +1,315 @@
+.pagina-conteudo {
+    width: min(100% - 2rem, var(--content-width));
+    margin-inline: auto;
+    padding-block: clamp(2.5rem, 6vw, 5rem);
+}
+
+.pagina-intro-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.pagina-intro-texto {
+    min-width: 0;
+}
+
+.pagina-conteudo h1 {
+    margin-bottom: 1rem;
+    color: var(--color-text);
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.pagina-subtitulo {
+    margin: 2rem 0 1rem;
+    color: var(--color-text);
+    font-size: 1.5rem;
+}
+
+.contato-intro {
+    position: relative;
+    grid-template-columns: minmax(0, 1fr) minmax(14rem, 19rem);
+    gap: clamp(1rem, 4vw, 3rem);
+    padding: clamp(1.5rem, 4vw, 3rem);
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 86% 20%, rgba(120, 96, 239, 0.16), transparent 42%),
+        linear-gradient(120deg, var(--color-surface), rgba(15, 29, 51, 0.72));
+    border: 1px solid var(--color-surface-border);
+    border-radius: calc(var(--border-radius) + 0.5rem);
+}
+
+.contato-etiqueta {
+    margin-bottom: 0.75rem;
+    color: var(--color-primary-light);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+}
+
+.contato-ilustracao {
+    position: relative;
+    display: grid;
+    width: clamp(14rem, 25vw, 19rem);
+    aspect-ratio: 1;
+    place-items: center;
+    justify-self: center;
+    border: 1px solid rgba(180, 163, 255, 0.18);
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(120, 96, 239, 0.16), rgba(120, 96, 239, 0.035) 62%, transparent 70%);
+    box-shadow: inset 0 0 3rem rgba(120, 96, 239, 0.08);
+}
+
+.contato-planeta {
+    width: 112%;
+    overflow: visible;
+    filter: drop-shadow(0 0 1.3rem rgba(155, 130, 255, 0.2));
+}
+
+.contato-orbita {
+    fill: none;
+    stroke: #b7a5ff;
+    stroke-width: 2;
+    opacity: 0.78;
+}
+
+.contato-orbita-frente {
+    stroke: #e5dcff;
+    stroke-width: 2.6;
+    stroke-dasharray: 104 172;
+    stroke-dashoffset: -10;
+    opacity: 0.95;
+}
+
+.contato-planeta-corpo {
+    stroke: #d7caff;
+    stroke-width: 1.5;
+}
+
+.contato-planeta-detalhe {
+    fill: none;
+    stroke: rgba(36, 39, 101, 0.43);
+    stroke-width: 2;
+    stroke-linecap: round;
+}
+
+.contato-estrela {
+    fill: #f2d9a0;
+}
+
+.contato-estrela-pequena {
+    fill: #d5c9ff;
+}
+
+.contato-satelite {
+    fill: #f1d8ff;
+    stroke: #9c83ff;
+    stroke-width: 2;
+}
+
+.contato-satelite-linha {
+    fill: none;
+    stroke: #f1d8ff;
+    stroke-width: 1.3;
+    stroke-linecap: round;
+}
+
+.contato-selo {
+    position: absolute;
+    display: grid;
+    width: 3.5rem;
+    aspect-ratio: 1;
+    place-items: center;
+    color: #e7ddff;
+    background: #101d34;
+    border: 1px solid rgba(183, 165, 255, 0.55);
+    border-radius: 1.1rem;
+    box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.28);
+}
+
+.contato-selo-email {
+    top: 10%;
+    left: 0;
+    transform: rotate(-9deg);
+}
+
+.contato-selo-perfil {
+    right: -2%;
+    bottom: 9%;
+    transform: rotate(8deg);
+}
+
+.contato-selo svg {
+    width: 1.65rem;
+    height: 1.65rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.contato-titulo-secao {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.contato-titulo-secao::before {
+    width: 0.35rem;
+    height: 1.35rem;
+    content: "";
+    background: linear-gradient(180deg, #c0adff, #7860ef);
+    border-radius: 999px;
+}
+
+.contato-grade .pagina-card {
+    background:
+        linear-gradient(145deg, rgba(255, 255, 255, 0.025), transparent 70%),
+        var(--color-surface);
+    transition:
+        transform var(--transition),
+        border-color var(--transition),
+        box-shadow var(--transition);
+}
+
+.contato-grade .pagina-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(183, 165, 255, 0.55);
+    box-shadow: 0 0.8rem 2rem rgba(0, 0, 0, 0.18);
+}
+
+.pagina-resumo {
+    max-width: 70ch;
+    color: var(--color-text-secondary);
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.pagina-decoracao {
+    display: block;
+    width: clamp(4rem, 10vw, 7rem);
+    height: auto;
+    opacity: 0.75;
+}
+
+.pagina-aviso {
+    margin-bottom: 1.5rem;
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.pagina-grade {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: 1rem;
+}
+
+.pagina-card {
+    padding: 1.25rem;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-surface-border);
+    border-radius: var(--border-radius);
+}
+
+.pagina-card h2 {
+    margin-bottom: 0.6rem;
+    color: var(--color-text);
+    font-size: 1.2rem;
+}
+
+.pagina-card p {
+    color: var(--color-text-secondary);
+    line-height: 1.6;
+}
+
+.pagina-card a {
+    color: var(--color-primary-light);
+    overflow-wrap: anywhere;
+}
+
+.pagina-etiqueta {
+    display: inline-block;
+    margin-bottom: 0.75rem;
+    color: var(--color-primary-light);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.equipe-foto {
+    position: relative;
+    display: grid;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    margin-bottom: 1rem;
+    place-items: center;
+    overflow: hidden;
+    border-radius: calc(var(--border-radius) - 4px);
+    background: linear-gradient(135deg, #14243c, #7860ef);
+    color: var(--color-text);
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 700;
+}
+
+.equipe-foto img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.equipe-iniciais {
+    display: grid;
+    width: 100%;
+    height: 100%;
+    place-items: center;
+}
+
+.pagina-link-placeholder {
+    margin-top: 0.75rem;
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+}
+
+.equipe-cargo {
+    margin-bottom: 0.75rem;
+    color: var(--color-primary-light);
+    font-size: 0.95rem;
+}
+
+.equipe-contato {
+    font-size: 0.9rem;
+    overflow-wrap: anywhere;
+}
+
+.pagina-card-link {
+    display: inline-block;
+    margin-top: 0.5rem;
+    font-weight: 700;
+}
+
+@media (max-width: 520px) {
+    .pagina-intro-layout {
+        grid-template-columns: minmax(0, 1fr) 3.5rem;
+        gap: 0.75rem;
+    }
+
+    .pagina-decoracao {
+        width: 3.5rem;
+    }
+
+    .contato-intro {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .contato-ilustracao {
+        width: min(15rem, 70vw);
+        margin-top: 0.5rem;
+    }
+}
